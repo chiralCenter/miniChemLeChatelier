@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+
+/* Layout, colors, spacing, and responsive states use Tailwind utilities in index.html. */
+body {
+  font-family: 'Noto Sans KR', system-ui, sans-serif;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #9abbb0;
+  outline-offset: 3px;
+}
