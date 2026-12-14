@@ -2,6 +2,8 @@
 
 **작은 화학 실험실 · miniChem** 시리즈의 첫 번째 방입니다. 직접 조건을 바꾸며 **르샤틀리에 원리와 화학 평형**을 탐구합니다.
 
+**[웹앱 바로가기](https://chiralcenter.github.io/miniChemLeChatelier/)** — 설치 없이 브라우저에서 실행할 수 있습니다. `main` 브랜치에 푸시한 변경 사항은 GitHub Pages를 통해 배포됩니다.
+
 시리즈 이름은 “작은 화학 실험실 · miniChem”, 이 방의 이름은 “르샤틀리에 실험실”이며 저장소 이름은 `miniChemLeChatelier`입니다. 저장소 이름은 `miniChem` 뒤에 주제를 붙이는 camelCase 규칙을 따릅니다. 화면 왼쪽 상단에는 시리즈 공통 타이틀을 사용합니다.
 
 `index.html`을 브라우저로 열면 실행됩니다. 설치나 빌드가 필요 없습니다. Tailwind CSS v4의 Play CDN을 사용하므로 스타일 로딩에는 인터넷 연결이 필요합니다. 외부 글꼴이 로드되지 않아도 시스템 글꼴로 작동합니다.
